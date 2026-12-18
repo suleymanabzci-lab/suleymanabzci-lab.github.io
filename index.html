@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Süleyman — Kişisel Sayfa</title>
+  <style>
+    :root {
+      --bg: #0e1117;
+      --card: #161b22;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #38bdf8;
+      --border: #262e3a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; letter-spacing: 0.4px; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent); }
+    main { max-width: 920px; margin: 0 auto; padding: 56px 20px; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin-bottom: 14px; }
+    .hero p { color: var(--muted); max-width: 600px; font-size: 1.05rem; }
+    .cta {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #071018;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin-top: 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .card h2 { font-size: 1.1rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      max-width: 920px;
+      margin: 40px auto 0;
+      padding: 24px 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">SÜLEYMAN</div>
+    <nav>
+      <a href="#alanlar">Alanlar</a>
+      <a href="#iletisim">Bağlantılar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Kendi alanım, kendi düzenim.</h1>
+      <p>Ücretsiz barındırma üzerinde çalışan, reklamsız ve bana ait kişisel merkez. Projelerim, videolarım ve notlarım burada toplanıyor.</p>
+      <a class="cta" href="#alanlar">İçerikleri Gör</a>
+    </section>
+
+    <section id="alanlar" class="grid">
+      <article class="card">
+        <h2>İçerik &amp; Video</h2>
+        <p>Kısa videolar, çekimler ve yayın bağlantıları için vitrin bölümü.</p>
+      </article>
+      <article class="card">
+        <h2>Projeler</h2>
+        <p>Denediğim araçlar, ufak tasarımlar ve devam eden işler.</p>
+      </article>
+      <article class="card">
+        <h2>Notlar</h2>
+        <p>Zamanla biriken rehberler, ayarlar ve favori listeler.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer id="iletisim">
+    Sıfır maliyetle yayınlanan kişisel sayfa · suleymanabzci-lab.github.io
+  </footer>
+</body>
+</html>
